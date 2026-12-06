@@ -16,6 +16,7 @@ set(sources
     TestPlatePrior.cpp
     TestProjectFolder.cpp
     TestProjectPortability.cpp
+    TestProjectPagesOrder.cpp
     TestSmartFilenameOrdering.cpp
     TestZoteroLoopSidecar.cpp)
 

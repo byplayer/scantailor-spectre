@@ -204,6 +204,8 @@ class MainWindow : public QMainWindow, private FilterUiInterface, private Ui::Ma
 
   void outputDirectoryChanged(const QString& newDir);
 
+  void pageOrderChanged();
+
   void outputFormatSettingChanged(int format);
   void tiffCompressionSettingChanged(int compression);
   void jpegQualitySettingChanged(int quality);

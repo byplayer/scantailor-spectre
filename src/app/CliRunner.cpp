@@ -515,7 +515,10 @@ bool CliRunner::loadImageFolder(const QString& folder, QString* errorMessage) {
 
   const QString outDir =
       m_options.workDir.isEmpty() ? finalize::Settings::getTempOutputDir(folder) : m_options.workDir;
-  m_window->createProjectFromFiles(folder, outDir, files, m_options.rtl, /*fixDpi=*/false);
+  // --rtl forces right-to-left; otherwise the profile's page order decides.
+  const bool rtl
+      = m_options.rtl || DefaultParamsProvider::getInstance().getParams().getPageSplitParams().isRightPageFirst();
+  m_window->createProjectFromFiles(folder, outDir, files, rtl, /*fixDpi=*/false);
   return true;
 }
 

@@ -175,6 +175,7 @@ class DefaultParamsDialog : public QDialog, private Ui::DefaultParamsDialog {
 
   ConnectionManager m_connectionManager;
   page_layout::PaperFitWidget* m_paperFitWidget = nullptr;
+  QCheckBox* m_rightPageFirstCB = nullptr;
 };
 
 

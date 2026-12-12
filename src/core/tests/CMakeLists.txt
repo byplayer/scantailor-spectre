@@ -4,6 +4,7 @@ set(sources
     TestBatchProcessingContext.cpp
     TestColorDetection.cpp
     TestContentSpanFinder.cpp
+    TestDefaultParamsProfile.cpp
     TestDurationFormatter.cpp
     TestOcrResult.cpp
     TestPageLayoutOutput.cpp
@@ -15,6 +16,7 @@ set(sources
     TestPlatePrior.cpp
     TestProjectFolder.cpp
     TestProjectPortability.cpp
+    TestProjectPagesOrder.cpp
     TestSmartFilenameOrdering.cpp
     TestZoteroLoopSidecar.cpp)
 
